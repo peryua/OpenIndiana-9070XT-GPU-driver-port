@@ -1,0 +1,6 @@
+#!/bin/sh
+# gpu x with amdgpu and glamor when the amdgpu boot environment runs otherwise the oi framebuffer x
+if [ -c /dev/dri/card0 ] && [ -x /opt/xorg-glamor/bin/Xorg ]; then
+	exec /opt/xorg-glamor/bin/Xorg -nolisten tcp -config xorg-amdgpu.conf "$@"
+fi
+exec /usr/bin/Xorg -nolisten tcp "$@"

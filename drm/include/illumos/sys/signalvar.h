@@ -1,0 +1,1 @@
+/* openbsd sys/signalvar.h */

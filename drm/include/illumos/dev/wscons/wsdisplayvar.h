@@ -1,0 +1,1 @@
+/* no wsdisplay on illumos */

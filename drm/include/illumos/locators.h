@@ -1,0 +1,1 @@
+/* openbsd locators.h not needed on illumos */
