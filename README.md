@@ -1,3 +1,4 @@
+<pre>
 openindiana 9070xt gpu driver port
 
 amdgpu driver for the amd radeon rx 9070 xt on openindiana aka illumos
@@ -65,3 +66,8 @@ then copy the usbkbm file to /kernel/drv/amd64/usbkbm and run bootadm update-arc
 license
 the illumos glue is cddl 1.0 see LICENSE
 every other file keeps the license at its top mostly mit
+</pre>
+
+<img src="screenshot.png">
+
+screenshot
